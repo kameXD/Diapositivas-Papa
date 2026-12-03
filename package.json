@@ -1,0 +1,25 @@
+{
+  "name": "diapositivas-papa",
+  "version": "1.0.0",
+  "description": "Presentación académica de Ética Profesional",
+  "scripts": {
+    "build": "node src/generate.js",
+    "export": "node scripts/exportar.js",
+    "verify": "node scripts/verificar.js",
+    "serve": "python3 -m http.server 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kameXD/Diapositivas-Papa.git"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "lucide-static": "1.87.0",
+    "pptxgenjs": "4.0.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.2"
+  },
+  "private": true
+}

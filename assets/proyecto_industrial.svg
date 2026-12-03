@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 520" width="1090" height="520">
+  <title>Ilustración original de una industria genérica, un río y una comunidad</title>
+  <rect width="1090" height="520" fill="#e6e5d7"/>
+  <circle cx="889" cy="102" r="49" fill="#e2ba74"/>
+  <path d="M0 242 129 100 259 188 419 73 642 229 794 126 935 147 1090 228V520H0Z" fill="#a8bbb2"/>
+  <path d="M0 286 163 182 312 237 447 168 645 272 883 194 1090 254V520H0Z" fill="#698980"/>
+  <path d="M0 311C230 276 365 279 589 331s346 37 501-1v190H0Z" fill="#b3b897"/>
+  <path d="M1090 350c-150 40-285 45-426 28-180-22-255-19-310 10-77 41 54 66 175 84 53 8 114 27 146 48H490c-37-15-109-25-175-38-120-24-206-63-157-109 59-56 258-62 509-21 144 24 281 12 423-28z" fill="#508998"/>
+  <path d="M1090 361c-135 40-285 44-444 25-165-20-249-12-282 8m67 64c83 15 154 21 226 62" fill="none" stroke="#b8d7ce" stroke-width="4"/>
+  <g stroke="#14263d" stroke-width="6" stroke-linejoin="round">
+    <path d="M91 316v-94l83-47v48l86-49v49l96-44v137z" fill="#f0e6cf"/>
+    <path d="M287 216v-96h24l11 76" fill="#ad6e53"/>
+    <path d="M356 316h74v-88h-74z" fill="#aa9170"/>
+    <path d="M122 256h40m22 0h40m22 0h40m22 0h31" fill="none" stroke-width="14"/>
+  </g>
+  <g fill="#efe4ca" stroke="#314d4f" stroke-width="5" stroke-linejoin="round">
+    <path d="M750 304v-40l27-22 29 22v40zM824 315v-37l30-22 32 22v37zM904 302v-44l34-27 34 27v44z"/>
+    <path d="m741 269 36-30 38 30m1 13 38-29 39 29m2-18 43-36 44 36" stroke="#a96951" fill="none" stroke-width="9"/>
+  </g>
+  <g fill="#386d63">
+    <path d="m710 322 18-51 19 51zm272 6 18-55 18 55zM1003 319l20-59 21 59zM630 350l15-48 15 48zM61 340l22-65 22 65zM489 309l15-48 15 48z"/>
+  </g>
+</svg>

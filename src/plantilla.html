@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El problema del desarrollo y de la cultura ética</title>
+  <link rel="stylesheet" href="src/estilos.css">
+  <script src="src/navegacion.js" defer></script>
+</head>
+<body>
+  <main id="presentacion">
+    <div class="visor" id="visor"><div class="lienzo" id="lienzo">
+      <!-- SLIDES -->
+    </div></div>
+    <nav class="controles" aria-label="Controles de presentación">
+      <div class="grupo">
+        <button id="anterior" type="button" aria-label="Diapositiva anterior" title="Anterior (←)">←</button>
+        <label class="salto">Diapositiva <select id="actual" aria-label="Ir a diapositiva"></select> / 24</label>
+        <button id="siguiente" type="button" aria-label="Siguiente diapositiva" title="Siguiente (→)">→</button>
+      </div>
+      <div class="grupo descargas">
+        <button id="pantalla" type="button">Pantalla completa</button>
+        <a href="Presentacion_Etica.pptx" download>Descargar PowerPoint</a>
+        <!-- PDF -->
+      </div>
+      <output id="estado" class="solo-lector" aria-live="polite"></output>
+    </nav>
+  </main>
+</body>
+</html>
